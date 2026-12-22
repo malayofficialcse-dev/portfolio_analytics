@@ -269,5 +269,41 @@ export const projectsData = [
     "createdAt": "2026-06-27T04:15:02.590Z",
     "updatedAt": "2026-06-28T17:44:06.756Z",
     "__v": 1
+  },
+  {
+    "_id": "6a3f4e463c227db8778fcaa1",
+    "title": "StayEase",
+    "description": "StayEase is a hotel booking platform where users can reserve rooms, book restaurant tables, and order food. It also includes an admin panel for managing hotel departments, with role-based access control.",
+    "technologies": [
+      "Microservice Architecture",
+      "NextJS",
+      "NestJS",
+      "PostgreSQL",
+      "MongoDB",
+      "Prisma",
+      "Tailwind CSS",
+      "Supabase Auth",
+      "OAuth",
+    ],
+    "imageUrls": [
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906697/510AB9FB-12C4-4007-8BCC-47F396A01B9F.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906697/ACDF89C6-C886-45B4-8E28-471EE8FB2A52.png",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906697/523C10F6-1211-4988-A610-DCF6E58D341E.png",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906697/0C7EF809-0EA3-4668-B40F-6A7D33D6F8F5.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906696/DFB19AA3-E819-4824-A3FD-5BC48C1D8D58.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906696/WhatsApp_Image_2026-12-22_at_7.44.16_AM.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906695/7DA40C99-2D7F-4353-870F-4B3CBC237A75.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906695/ECF40393-37BC-483E-BB4F-38593B60536A.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906695/577D617D-C7A4-4351-946B-771CEB239D23.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906695/ACB605FC-A21C-463F-BB16-D7D43011175A.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797906695/9F755AB9-4213-4171-93CD-72C9D563B4A8.jpg"
+    ],
+    "pdfUrls": [],
+    "projectUrl": "",
+    "githubUrl": "https://github.com/malayofficialcse-dev/Hotel_Management",
+    "featured": true,
+    "createdAt": "2026-12-22T02:34:05.871Z",
+    "updatedAt": "2026-12-22T02:34:05.871Z",
+    "__v": 0
   }
 ];

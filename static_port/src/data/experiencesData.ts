@@ -7,7 +7,7 @@ export const experiencesData = [
     "endDate": "2025-09-01T00:00:00.000Z",
     "isCurrent": false,
     "documentUrls": [
-      "/uploads/documents-1766808932367-672250327.pdf"
+      "https://1drv.ms/b/c/3f25601fe68b3ce9/IQDNDhR7RFBKTZaDB6_mMcz5AbxqHMx9u0yiQIQtwPwTyko?e=gDNUDq"
     ],
     "skills": [
       {
@@ -25,16 +25,19 @@ export const experiencesData = [
       }
     ],
     "projects": [],
+    "imageUrls":[
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797907671/9DE7C45B-2FD2-4078-8C71-C9133C047E75.jpg"
+    ],
     "createdAt": "2025-12-27T04:15:32.596Z",
     "updatedAt": "2026-01-02T16:14:57.519Z",
     "__v": 0
   },
   {
     "_id": "696c7665df452acce70d6d80",
-    "company": "INNOBYTES SERVICES",
+    "company": "BackendCoder.In",
     "role": "Backend Developer",
-    "joinDate": "2025-11-11T00:00:00.000Z",
-    "endDate": "2026-01-10T00:00:00.000Z",
+    "joinDate": "2025-07-01T00:00:00.000Z",
+    "endDate": "2025-09-30T00:00:00.000Z",
     "isCurrent": false,
     "documentUrls": [
       "/uploads/documents-1768715877283-377704167.pdf",
@@ -65,7 +68,8 @@ export const experiencesData = [
     ],
     "projects": [],
     "imageUrls": [
-      "https://res.cloudinary.com/ddbneook5/image/upload/v1768715880/experiences/main/rkzqo3ejcy0u7wa3stw0.png"
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797908356/experience_letter.jpg",
+      "https://res.cloudinary.com/dmh0ivb3o/image/upload/v1797908396/offer_mail.png"
     ],
     "createdAt": "2026-01-18T05:58:03.265Z",
     "updatedAt": "2026-01-18T05:58:03.265Z",
@@ -76,7 +80,8 @@ export const experiencesData = [
     "company": "Pathfinder Educational Centre ",
     "role": "Full Stack Developer ",
     "joinDate": "2025-11-24T00:00:00.000Z",
-    "isCurrent": true,
+    "endDate": "2026-12-21T00:00:00.000Z",
+    "isCurrent": false,
     "documentUrls": [
       "/uploads/documents-1782669664666-957966009.pdf"
     ],

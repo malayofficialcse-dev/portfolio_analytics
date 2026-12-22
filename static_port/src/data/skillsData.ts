@@ -160,6 +160,34 @@ export const skillsData = [
         "category": "backend",
         "iconUrl": "https://res.cloudinary.com/ddbneook5/image/upload/v1782544062/portfolio/fsfwnqyrcpsxs2igrnmu.png",
         "_id": "6a3f76bf3c227db8778fd1be"
+      },
+      {
+        "name": "NestJS",
+        "level": 80,
+        "category": "backend",
+        "iconUrl": "https://cdn.simpleicons.org/nestjs",
+        "_id": "6a3f80003c227db8778fd100"
+      },
+      {
+        "name": "Prisma",
+        "level": 80,
+        "category": "database",
+        "iconUrl": "https://cdn.simpleicons.org/prisma",
+        "_id": "6a3f80003c227db8778fd101"
+      },
+      {
+        "name": "Supabase",
+        "level": 80,
+        "category": "database",
+        "iconUrl": "https://cdn.simpleicons.org/supabase",
+        "_id": "6a3f80003c227db8778fd102"
+      },
+      {
+        "name": "PostgreSQL",
+        "level": 80,
+        "category": "database",
+        "iconUrl": "https://cdn.simpleicons.org/postgresql",
+        "_id": "6a3f80003c227db8778fd103"
       }
     ],
     "theoreticalSkills": [
